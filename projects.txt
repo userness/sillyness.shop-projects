@@ -1,1 +1,2 @@
 "Snowman3", "snowman3.sillyness.shop", "https://snowman3.sillyness.shop/snowman3.png"
+"Arackus", "https://arackus.lovable.app/clients", "https://i.ibb.co/G344QwLD/IMG-3312.jpg"
