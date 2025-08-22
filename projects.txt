@@ -1,1 +1,1 @@
-"Snowman3", "3.sillyness.shop", "https://3.sillyness.shop/snowman3.png"
+"Snowman3", "snowman3.sillyness.shop", "https://snowman3.sillyness.shop/snowman3.png"
